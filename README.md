@@ -98,13 +98,14 @@
 - MASA Community - https://www.masastack.com/
 - Thoughtworks Community - https://www.thoughtworks.com/zh-cn/careers/program/community ![自营微信群](https://img.shields.io/badge/自营微信群-ff1414.svg)
 
-### Bilibili (China Youtube)
-- 杨中科  ![MVP](https://img.shields.io/badge/MVP-2d6cbe.svg) ![粉丝](https://img.shields.io/badge/粉丝-234k-blue)
+### Bilibili (China Youtube) Updated on Nov 24, 2026
+- 杨中科  ![MVP](https://img.shields.io/badge/MVP-2d6cbe.svg) ![粉丝](https://img.shields.io/badge/粉丝-24.3k-blue)
 - FireUG技术社区 ![粉丝](https://img.shields.io/badge/粉丝-36k-blue)
 - Dotnet知识库 ![卖课](https://img.shields.io/badge/卖课-1d4d05.svg) ![朝夕](https://img.shields.io/badge/朝夕-FFE751.svg) ![粉丝](https://img.shields.io/badge/粉丝-15k-blue)
-- 朝夕教育  ![卖课](https://img.shields.io/badge/卖课-1d4d05.svg) ![朝夕](https://img.shields.io/badge/朝夕-FFE751.svg) ![粉丝](https://img.shields.io/badge/粉丝-62k-blue)
+- 朝夕教育  ![卖课](https://img.shields.io/badge/卖课-1d4d05.svg) ![朝夕](https://img.shields.io/badge/朝夕-FFE751.svg) ![粉丝](https://img.shields.io/badge/粉丝-67k-blue)
 - 奕鼎通教育 ![卖课](https://img.shields.io/badge/卖课-1d4d05.svg) ![粉丝](https://img.shields.io/badge/粉丝-15k-blue)
 - 元讯-趣编程教育 ![MVP](https://img.shields.io/badge/MVP-2d6cbe.svg) ![卖课](https://img.shields.io/badge/卖课-1d4d05.svg) ![粉丝](https://img.shields.io/badge/粉丝-1.2k-blue) 
+- 苏州の酱醋茶 ![MVP](https://img.shields.io/badge/MVP-2d6cbe.svg) ![粉丝](https://img.shields.io/badge/粉丝-14k-blue)
 - DotNET大王 ![卖课](https://img.shields.io/badge/卖课-1d4d05.svg) ![朝夕](https://img.shields.io/badge/朝夕-FFE751.svg) ![粉丝](https://img.shields.io/badge/粉丝-20k-blue)
 - Ant编程 ![粉丝](https://img.shields.io/badge/粉丝-16k-blue) ![自营QQ群](https://img.shields.io/badge/自营QQ群-ff0c85.svg)
 - Dotnet学霸 ![卖课](https://img.shields.io/badge/卖课-1d4d05.svg) ![朝夕](https://img.shields.io/badge/朝夕-FFE751.svg) ![粉丝](https://img.shields.io/badge/粉丝-3k-blue)
@@ -116,7 +117,7 @@
 - MASA技术团队 ![粉丝](https://img.shields.io/badge/粉丝-2k-blue)
 - ArgoZhang ![MVP](https://img.shields.io/badge/MVP-2d6cbe.svg) ![粉丝](https://img.shields.io/badge/粉丝-5k-blue) ![自营QQ群](https://img.shields.io/badge/自营QQ群-ff0c85.svg)
 - 鬼谷子 (MASA前CTO) ![MVP](https://img.shields.io/badge/MVP-2d6cbe.svg) ![粉丝](https://img.shields.io/badge/粉丝-1k-blue) 
-- 一线码农聊技术 ![粉丝](https://img.shields.io/badge/粉丝-14k-blue) ![卖课](https://img.shields.io/badge/卖课-1d4d05.svg)
+- 一线码农聊技术 ![粉丝](https://img.shields.io/badge/粉丝-15k-blue) ![卖课](https://img.shields.io/badge/卖课-1d4d05.svg)
 - JusterZhu ![MVP](https://img.shields.io/badge/MVP-2d6cbe.svg) ![粉丝](https://img.shields.io/badge/粉丝-5k-blue) ![自营微信群](https://img.shields.io/badge/自营微信群-ff1414.svg)
 - Will保哥 ![MVP](https://img.shields.io/badge/RD-2d6cbe.svg) ![粉丝](https://img.shields.io/badge/粉丝-3k-blue)
 - 许泽宇的技术分享 ![MVP](https://img.shields.io/badge/MVP-2d6cbe.svg) ![粉丝](https://img.shields.io/badge/粉丝-3k-blue)
