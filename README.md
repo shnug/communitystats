@@ -40,7 +40,6 @@
 
 #### 广东 Guangdong
 - dotnet跨平台 - 广东 ![MVP](https://img.shields.io/badge/MVP-2d6cbe.svg)  ![知识星球](https://img.shields.io/badge/知识星球-708aff.svg) ![营销号](https://img.shields.io/badge/营销号-d69eff.svg) 
-- CSharp精选营 - 广东 ![自营微信群](https://img.shields.io/badge/自营微信群-ff1414.svg)
 - token的技术分享 - 广东 ![MVP](https://img.shields.io/badge/MVP-2d6cbe.svg) ![自营QQ群](https://img.shields.io/badge/自营QQ群-ff0c85.svg)
 - 老码识途 - 广东
 - DotNET全栈开发 - 广东 
@@ -48,7 +47,8 @@
 - 微服务知多少 - 广东 ![MVP](https://img.shields.io/badge/MVP-2d6cbe.svg)
 - Dotnet Dancer - 广东 ![自营微信群](https://img.shields.io/badge/自营微信群-ff1414.svg)
 - NotOnlyCsharp - 广东
-- JusterZhu - 上海 ![MVP](https://img.shields.io/badge/MVP-2d6cbe.svg)
+- JusterZhu - 广东 ![MVP](https://img.shields.io/badge/MVP-2d6cbe.svg)
+- DotNet码农刚子 - 深圳 ![自营微信群](https://img.shields.io/badge/自营微信群-ff1414.svg)
 
 #### 江苏 Jiangsu
 - 大内老A - 江苏 ![MVP](https://img.shields.io/badge/MVP-2d6cbe.svg)
