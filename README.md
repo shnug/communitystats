@@ -62,7 +62,7 @@
 - 华山论术 - 浙江 ![停更](https://img.shields.io/badge/停更-ffff00.svg)
 
 #### 安徽 Anhui
-- 程序员阿亮 - 安徽 ![自营微信群](https://img.shields.io/badge/自营微信群-ff1414.svg)
+- 程序员阿亮 - 安徽 ![自营微信群](https://img.shields.io/badge/自营微信群-ff1414.svg) ![停更](https://img.shields.io/badge/停更-ffff00.svg)
 - 码农读书 - 安徽 ![卖课](https://img.shields.io/badge/卖课-1d4d05.svg)
 - 一线码农聊技术 - 安徽 ![卖课](https://img.shields.io/badge/卖课-1d4d05.svg) ![自营微信群](https://img.shields.io/badge/自营微信群-ff1414.svg) ![知识星球](https://img.shields.io/badge/知识星球-708aff.svg)
 - dotnet安全矩阵 - 安徽 ![知识星球](https://img.shields.io/badge/知识星球-708aff.svg)
