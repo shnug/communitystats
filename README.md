@@ -45,8 +45,8 @@
 - DotNET全栈开发 - 广东 
 - Dotnet NB - 广东 ![MVP](https://img.shields.io/badge/MVP-2d6cbe.svg) ![营销号](https://img.shields.io/badge/营销号-d69eff.svg) ![自营微信群](https://img.shields.io/badge/自营微信群-ff1414.svg)
 - 微服务知多少 - 广东 ![MVP](https://img.shields.io/badge/MVP-2d6cbe.svg)
-- Dotnet Dancer - 广东 ![自营微信群](https://img.shields.io/badge/自营微信群-ff1414.svg)
-- NotOnlyCsharp - 广东
+- Dotnet Dancer - 广东 ![自营微信群](https://img.shields.io/badge/自营微信群-ff1414.svg) ![停更](https://img.shields.io/badge/停更-ffff00.svg)
+- NotOnlyCsharp - 广东 ![停更](https://img.shields.io/badge/停更-ffff00.svg)
 - JusterZhu - 广东 ![MVP](https://img.shields.io/badge/MVP-2d6cbe.svg)
 - DotNet码农刚子 - 深圳 ![自营微信群](https://img.shields.io/badge/自营微信群-ff1414.svg)
 
