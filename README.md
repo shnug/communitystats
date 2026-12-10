@@ -59,7 +59,7 @@
 - Dotnet工具箱 - 浙江 
 - 编程乐趣 - 浙江杭州 ![MVP](https://img.shields.io/badge/MVP-2d6cbe.svg)  ![知识星球](https://img.shields.io/badge/知识星球-708aff.svg)
 - .NET数字智能化基地 - 浙江 ![卖课](https://img.shields.io/badge/卖咨询-1d4d05.svg)
-- 华山论术 - 浙江 
+- 华山论术 - 浙江 ![停更](https://img.shields.io/badge/停更-ffff00.svg)
 
 #### 安徽 Anhui
 - 程序员阿亮 - 安徽 ![自营微信群](https://img.shields.io/badge/自营微信群-ff1414.svg)
